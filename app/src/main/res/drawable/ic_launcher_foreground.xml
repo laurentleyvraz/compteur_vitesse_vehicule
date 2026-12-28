@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Arc extérieur du compteur -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,68 A28,28 0 1,1 80,68"
+        android:strokeWidth="6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Zone vitesse haute -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M71,34 A28,28 0 0,1 80,68"
+        android:strokeWidth="6"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+    <!-- Aiguille -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,60 L71,41"
+        android:strokeWidth="5"
+        android:strokeColor="#FF6D00"
+        android:strokeLineCap="round" />
+    <!-- Pivot central -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 A6,6 0 1,0 54,66 A6,6 0 1,0 54,54 Z" />
+    <!-- Barre numérique km/h -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M42,74 L66,74 A3,3 0 0,1 66,80 L42,80 A3,3 0 0,1 42,74 Z" />
+</vector>
